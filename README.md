@@ -111,7 +111,7 @@ README.md
 - JDK 17
 - Android SDK (minSdk 24, targetSdk 34)
 - SQLite
-- Эмулятор или устройство с Android 7.0+
+- Эмулятор или устройство с Android 8.0+
 
 ### Установка
 
