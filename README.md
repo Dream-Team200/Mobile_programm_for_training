@@ -1,7 +1,9 @@
 # Мобильное приложения для домашних тренировок
 
 **Статус:** В разработке.
+
 **Учебная группа:** К-ИСП-241.
+
 **Учебный год:** 2026–2027. 
 
 ## 1. Описание проекта
@@ -12,12 +14,12 @@
 ## 2. Функциональные возможности
 
 ### Реализованные функции
-- [x] 
+- [x] - Онбординг из 7 экранов (имя, пол, цель, акцент на часть тела, уровень, вес/рост)
 - [x] 
 - [x] 
 
 ### Планируемые функции
-- [ ] Онбординг из 7 экранов (имя, пол, цель, акцент на часть тела, уровень, вес/рост)
+- [x] Онбординг из 7 экранов (имя, пол, цель, акцент на часть тела, уровень, вес/рост)
 - [ ] Локальная БД SQLite: 7 таблиц (user, workout, exercise, achievement, user_achievement, completed_workout, weight_log)
 - [ ] Импорт контента из assets/workouts.json и assets/achievements.json при первом запуске
 - [ ] Главный экран с BottomNavigationView на 4 вкладки
@@ -36,7 +38,7 @@
 
 Дизайн пользовательского интерфейса создан в Figma.
 
-**[Открыть макет в Figma](https://www.figma.com/)**
+**[Открыть макет в Figma](https://www.figma.com/design/FKQUYZdKOA7x82BQ378zAL/%D0%9F%D1%80%D0%BE%D1%82%D0%BE%D1%82%D0%B8%D0%BF-%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%B0?node-id=0-1&t=p33Mc8I4xrfOMVl0-1)**
 
 Основные экраны:
 - Онбординг (Welcome, Name, Gender, Goal, TargetMuscle, Level, BodyParams)
@@ -63,9 +65,9 @@
 - weight_log - записи веса по дням (UNIQUE по user_id + date)
 
 **Документация:**
-- [Описание базы данных](docs/database.md)
-- [Схемы базы данных](docs/er-diagram.md)
-- [SQL-скрипт создания БД](database/schema.sql)
+- [Описание базы данных](docs_for_db/database.md)
+- [Схемы базы данных](docs_for_db/er-diagram.md)
+- [SQL-скрипт создания БД](docs_for_db/schema.sql)
 
 ## 6. Архитектура и структура проекта
 
@@ -111,7 +113,7 @@ README.md
 - JDK 17
 - Android SDK (minSdk 24, targetSdk 34)
 - SQLite
-- Эмулятор или устройство с Android 7.0+
+- Эмулятор или устройство с Android 8.0+
 
 ### Установка
 
