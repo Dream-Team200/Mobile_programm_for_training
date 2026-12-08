@@ -65,9 +65,9 @@
 - weight_log - записи веса по дням (UNIQUE по user_id + date)
 
 **Документация:**
-- [Описание базы данных](docs/database.md)
-- [Схемы базы данных](docs/er-diagram.md)
-- [SQL-скрипт создания БД](database/schema.sql)
+- [Описание базы данных](docs_for_db/database.md)
+- [Схемы базы данных](docs_for_db/er-diagram.md)
+- [SQL-скрипт создания БД](docs_for_db/schema.sql)
 
 ## 6. Архитектура и структура проекта
 
