@@ -106,7 +106,7 @@ README.md
 
 ## 7. Установка и запуск
 
-### Требования
+### Требованияs
 - Android Studio
 - JDK 17
 - Android SDK (minSdk 24, targetSdk 34)
