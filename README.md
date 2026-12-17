@@ -15,14 +15,14 @@
 
 ### Реализованные функции
 - [x] - Онбординг из 7 экранов (имя, пол, цель, акцент на часть тела, уровень, вес/рост)
-- [x] 
+- [x] - Главный экран с BottomNavigationView на 4 вкладки
 - [x] 
 
 ### Планируемые функции
 - [x] Онбординг из 7 экранов (имя, пол, цель, акцент на часть тела, уровень, вес/рост)
 - [ ] Локальная БД SQLite: 7 таблиц (user, workout, exercise, achievement, user_achievement, completed_workout, weight_log)
 - [ ] Импорт контента из assets/workouts.json и assets/achievements.json при первом запуске
-- [ ] Главный экран с BottomNavigationView на 4 вкладки
+- [x] Главный экран с BottomNavigationView на 4 вкладки
 
 ## 3. Технологический стек
 
